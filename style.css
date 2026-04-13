@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #313e51;
+    font-family: sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Toggle no canto superior direito */
+header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 1.5rem 2.5rem;
+}
+
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.theme-icon {
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+.toggle-track {
+    width: 3rem;
+    height: 1.6rem;
+    background-color: #a729f5;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    padding: 0.2rem;
+}
+
+.toggle-thumb {
+    width: 1.2rem;
+    height: 1.2rem;
+    background-color: #ffffff;
+    border-radius: 50%;
+    margin-left: auto;
+}
+
+/* Layout principal */
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    padding: 2rem 6rem;
+    gap: 6rem;
+}
+
+/* Lado esquerdo */
+.welcome-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex: 1;
+}
+
+.welcome-text h1 {
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+.welcome-text h1 strong {
+    font-weight: 700;
+    display: block;
+}
+
+.welcome-text p {
+    font-size: 1rem;
+    color: #abc1e1;
+    font-style: italic;
+    margin-top: 1rem;
+}
+
+/* Lado direito - lista de categorias */
+.quiz-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex: 1;
+}
+
+.quiz-item {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    background-color: #3d5166;
+    border-radius: 0.75rem;
+    padding: 0.9rem 1.2rem;
+    cursor: pointer;
+}
+
+.quiz-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.icon-html {
+    background-color: #fff1e9;
+    color: #ff7e35;
+}
+
+.icon-css {
+    background-color: #e0fdef;
+    color: #2fd887;
+}
+
+.icon-js {
+    background-color: #ebf0ff;
+    color: #306aff;
+}
+
+.icon-accessibility {
+    background-color: #f6e7ff;
+    color: #a729f5;
+}
+
+.quiz-item span {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+}
